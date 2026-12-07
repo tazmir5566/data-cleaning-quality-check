@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-labelledby="t d">
+<title id="t">Data Cleaning and Quality Check - B2B Lead Warriors</title>
+<desc id="d">Cover graphic for Data Cleaning and Quality Check: navy background, the B2B Lead Warriors name in teal, and a small network of connected points.</desc>
+<rect width="1280" height="320" fill="#0A1728"/>
+<rect x="64" y="64" width="6" height="192" fill="#45D4C3"/>
+<g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<text x="92" y="92" font-size="16" letter-spacing="3" fill="#45D4C3" font-weight="600">B2B LEAD WARRIORS</text>
+<text x="92" y="160" font-size="46" font-weight="700" fill="#E8EEF5">Data Cleaning and Quality Check</text>
+<text x="92" y="204" font-size="21" fill="#A9B8CC">Messy contact lists to CRM-ready files, with an audit trail</text>
+<text x="92" y="246" font-size="15" fill="#A9B8CC">Demonstration project on synthetic data</text>
+</g>
+<g transform="translate(1000 80)"><line x1="0" y1="10" x2="80" y2="40" stroke="#45D4C3" stroke-opacity="0.45" stroke-width="2"/><line x1="30" y1="70" x2="80" y2="40" stroke="#45D4C3" stroke-opacity="0.45" stroke-width="2"/><line x1="30" y1="70" x2="90" y2="110" stroke="#45D4C3" stroke-opacity="0.45" stroke-width="2"/><line x1="10" y1="130" x2="90" y2="110" stroke="#45D4C3" stroke-opacity="0.45" stroke-width="2"/><line x1="80" y1="40" x2="160" y2="75" stroke="#45D4C3" stroke-opacity="0.45" stroke-width="2"/><line x1="90" y1="110" x2="160" y2="75" stroke="#45D4C3" stroke-opacity="0.45" stroke-width="2"/><circle cx="0" cy="10" r="6" fill="#0A1728" stroke="#45D4C3" stroke-width="2"/><circle cx="30" cy="70" r="6" fill="#0A1728" stroke="#45D4C3" stroke-width="2"/><circle cx="10" cy="130" r="6" fill="#0A1728" stroke="#45D4C3" stroke-width="2"/><circle cx="80" cy="40" r="6" fill="#0A1728" stroke="#45D4C3" stroke-width="2"/><circle cx="90" cy="110" r="6" fill="#0A1728" stroke="#45D4C3" stroke-width="2"/><circle cx="160" cy="75" r="12" fill="#45D4C3" stroke="#45D4C3" stroke-width="2"/></g>
+</svg>

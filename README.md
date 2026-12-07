@@ -1,5 +1,10 @@
 # Data Cleaning and Quality Check
 
+<!-- brand:cover -->
+![Cover graphic for Data Cleaning and Quality Check: navy background, the B2B Lead Warriors name in teal and a small network of connected points](docs/cover.svg)
+<!-- /brand:cover -->
+
+
 A demonstration of how a messy contact list is turned into a consistent, usable file, with every change documented.
 
 > **Synthetic data notice:** All companies, people, websites and emails here are fictional and use the reserved `.example` top-level domain. This is a demonstration project, not paid client work.
@@ -74,3 +79,60 @@ What it does not do: it makes no DNS or mail-server lookups, so it says nothing 
 ---
 
 Prepared by [Tazmir Hossain](https://github.com/tazmir5566) · B2B Lead Warriors
+
+<!-- brand:start -->
+## Business problem
+
+Raw contact exports carry duplicates, mixed formats and invalid emails that cause failed CRM imports and wasted outreach.
+
+## Approach
+
+Written cleaning rules, a Python tool that repeats them, the raw file kept untouched, an append-only audit log, CRM import files and a local QA dashboard.
+
+## Sample output (demo)
+
+![Demo output chart for Data Cleaning and Quality Check on synthetic data: cleaning run summary, with the figures listed in the table below](docs/sample-output.svg)
+
+The same figures as text (demo, synthetic data; produced by this repository's code, from examples/sample-run/summary.json):
+
+| Measure | Value |
+| --- | --- |
+| Records in | 20 |
+| Records out | 18 |
+| Exact duplicates merged | 2 |
+| Issue groups logged | 16 |
+| Records by review status: Ready | 10 |
+| Records by review status: Needs research | 6 |
+| Records by review status: Needs review | 2 |
+
+Regenerate the image with `python -m tools.make_sample_output`; a test fails if the committed image no longer matches what the code produces.
+
+## Features
+
+- 20 messy rows cleaned to 18 with an issue log
+- Email syntax and domain-format checks (no deliverability claims)
+- Enrichment with required source and date fields
+- CRM import files for HubSpot, Salesforce Lead, GoHighLevel and Airtable
+- Counts-only local QA dashboard
+
+## Test evidence
+
+- Command: `python -m unittest discover -s tests -t . -v`
+- 76 automated tests, all passing in a local run on December 8, 2026. The same command runs in GitHub Actions on every push.
+- Included: tests that check the sample-output image is reproducible from the code, the cover is accessible, and the README keeps its business links.
+- Limitation: Email checks cover syntax and domain format only: no DNS/MX lookups, mailbox checks or deliverability tests. CRM import files were not tested on a live CRM.
+
+## Client benefits
+
+- Every change is traceable to a rule and a log line
+- The original file is never overwritten
+- Import-ready files with rejects listed separately
+
+These describe what the method provides on a sample, not results achieved for any client.
+
+## Work with me
+
+Need lead research, data cleaning or CRM-ready enrichment done carefully? [B2B Lead Warriors](https://www.b2bleadwarriors.com/) · [Contact](https://www.b2bleadwarriors.com/contact/) · [Upwork profile](https://www.upwork.com/freelancers/tazmirleadgenerationdatamining)
+
+Upwork figures as of December 8, 2026, from an account screenshot provided by Tazmir Hossain: Top Rated Plus, 99% Job Success, $200K+ earned, 680+ total jobs (all contracts, not only completed ones), 17,500+ hours. This repository is a demonstration on synthetic data, not client work.
+<!-- /brand:end -->
