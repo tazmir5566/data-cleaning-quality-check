@@ -1,0 +1,4 @@
+record_id,issue_type,detail,action
+C06,Missing provenance,"email needs email_source_type and a valid, non-future email_source_date (YYYY-MM-DD)",Email not applied
+C03,Conflicting email,Enriched email differs from the existing email,Existing email kept; record marked Needs review
+C99,Unknown record_id,No cleaned record with this ID,Row skipped

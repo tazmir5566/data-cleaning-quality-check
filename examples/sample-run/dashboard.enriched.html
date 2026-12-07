@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lead list QA dashboard (after enrichment)</title><style>
+body{font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;background:#f6f8fa;color:#14212b}
+main{max-width:980px;margin:0 auto;padding:24px 20px 48px}
+h1{font-size:22px;margin:0 0 4px} h2{font-size:16px;margin:28px 0 10px}
+.sub{color:#516173;margin:0 0 18px;font-size:13px}
+.banner{background:#fff7e0;border:1px solid #e9d28a;padding:10px 14px;border-radius:8px;margin:12px 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.card{background:#fff;border:1px solid #d9e0e7;border-radius:10px;padding:12px 14px}
+.card b{display:block;font-size:26px;line-height:1.1}.card span{font-size:12px;color:#516173}
+.bar{display:flex;height:22px;border-radius:6px;overflow:hidden;background:#e5eaef}
+.bar div{height:100%}
+.legend{display:flex;gap:16px;flex-wrap:wrap;margin-top:8px;font-size:13px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px}
+table{border-collapse:collapse;width:100%;background:#fff;border:1px solid #d9e0e7;border-radius:8px;overflow:hidden;font-size:13px}
+th,td{text-align:left;padding:7px 10px;border-bottom:1px solid #e8edf2;vertical-align:top}
+th{background:#eef2f6;font-weight:600}
+code{background:#eef2f6;padding:1px 5px;border-radius:4px;font-size:12px;word-break:break-all}
+ul.limits{margin:6px 0 0 18px;padding:0;color:#34475a;font-size:13px}
+</style></head>
+<body><main>
+<h1>Lead list QA dashboard (after enrichment)</h1><p class='sub'>Run <code>sample-2026-12-08</code> · tool v0.1.0 · input <code>01-raw-sample-list.csv</code> · SHA-256 <code>9b42fbe709cf25ec441d9b243a0344ee03632f7e4db8cf012d1a9056d6d7e967</code></p><div class="banner"><b>Synthetic data.</b> This run used the <code>--synthetic</code> option. Records are fictional and use reserved test domains that cannot receive mail.</div>
+<div class="cards"><div class="card"><b>18</b><span>Records in</span></div><div class="card"><b>18</b><span>Records out</span></div><div class="card"><b>0</b><span>Exact duplicates merged</span></div><div class="card"><b>10</b><span>Ready</span></div><div class="card"><b>5</b><span>Needs research</span></div><div class="card"><b>3</b><span>Needs review</span></div></div>
+<h2>QA status</h2><div class="bar"><div style="width:55.56%;background:#1b7f5c" title="Ready: 10"></div><div style="width:27.78%;background:#b45309" title="Needs research: 5"></div><div style="width:16.67%;background:#4338ca" title="Needs review: 3"></div></div><div class="legend"><span><i class="dot" style="background:#1b7f5c"></i>Ready 10</span><span><i class="dot" style="background:#b45309"></i>Needs research 5</span><span><i class="dot" style="background:#4338ca"></i>Needs review 3</span></div>
+<h2>Issues by type (records affected)</h2><table><thead><tr><th>Issue type</th><th>Records</th></tr></thead><tbody><tr><td>Missing provenance</td><td>1</td></tr><tr><td>Conflicting email</td><td>1</td></tr><tr><td>Unknown record_id</td><td>1</td></tr></tbody></table>
+<h2>Email checks (syntax and domain format only)</h2>
+<table><thead><tr><th>Syntax result</th><th>Records</th></tr></thead><tbody><tr><td>Invalid syntax (cleared)</td><td>2</td></tr><tr><td>Missing</td><td>1</td></tr><tr><td>Valid syntax</td><td>15</td></tr></tbody></table>
+<h2>Email verification status (from external tools)</h2>
+<table><thead><tr><th>Status</th><th>Records</th></tr></thead><tbody><tr><td>Not checked</td><td>15</td></tr><tr><td>Not found</td><td>3</td></tr></tbody></table>
+<h2>Flags</h2><table><thead><tr><th>Flag</th><th>Records</th></tr></thead><tbody><tr><td>enrichment_conflict</td><td>1</td></tr><tr><td>free_mail_style</td><td>1</td></tr><tr><td>possible_duplicate</td><td>2</td></tr><tr><td>reserved_domain</td><td>15</td></tr><tr><td>role_based</td><td>1</td></tr></tbody></table>
+<h2>Issue log</h2><table><thead><tr><th>ID</th><th>Type</th><th>Field</th><th>Description</th><th>Records</th><th>Action</th></tr></thead><tbody><tr><td>E01</td><td>Missing provenance</td><td></td><td>email needs email_source_type and a valid, non-future email_source_date (YYYY-MM-DD)</td><td>C06</td><td>Email not applied</td></tr><tr><td>E02</td><td>Conflicting email</td><td></td><td>Enriched email differs from the existing email</td><td>C03</td><td>Existing email kept; record marked Needs review</td></tr><tr><td>E03</td><td>Unknown record_id</td><td></td><td>No cleaned record with this ID</td><td>C99</td><td>Row skipped</td></tr></tbody></table>
+<h2>What this does not check</h2><ul class="limits"><li>Checks cover formatting and email syntax/domain format only.</li><li>No DNS/MX lookups, mailbox checks or deliverability tests were performed.</li><li>&#x27;Not checked&#x27; means no external verification result has been recorded.</li></ul>
+</main></body></html>

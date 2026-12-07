@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lead-qa"
+version = "0.1.0"
+description = "Offline CSV cleaning and QA for B2B contact lists: audit log, email syntax/domain checks, CRM import mapping."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+lead-qa = "lead_qa.cli:main"
+
+[tool.setuptools]
+packages = ["lead_qa"]
+
+[tool.setuptools.package-data]
+lead_qa = ["config/*.json"]

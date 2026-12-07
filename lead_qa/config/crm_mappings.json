@@ -1,0 +1,96 @@
+{
+  "_comment": "Suggested import headers per CRM. Header text is a convenience: every CRM importer lets you map columns by hand. Custom columns (custom: true) need a matching custom field/property created in the CRM first, or use --no-custom to drop them.",
+  "targets": {
+    "hubspot": {
+      "object": "Contact",
+      "required": ["email"],
+      "required_note": "HubSpot treats email as the primary identifier for contacts.",
+      "docs_status": "Standard property labels from HubSpot's default contact properties; not tested against a live portal.",
+      "columns": [
+        {"source": "first_name", "header": "First Name"},
+        {"source": "last_name", "header": "Last Name"},
+        {"source": "email", "header": "Email"},
+        {"source": "job_title", "header": "Job Title"},
+        {"source": "company_name", "header": "Company Name"},
+        {"source": "website", "header": "Website URL"},
+        {"source": "phone", "header": "Phone Number"},
+        {"source": "city", "header": "City"},
+        {"source": "state", "header": "State/Region"},
+        {"source": "country", "header": "Country/Region"},
+        {"source": "email_verification_status", "header": "Email Verification Status", "custom": true},
+        {"source": "email_verification_tool", "header": "Email Verification Tool", "custom": true},
+        {"source": "email_verification_date", "header": "Email Verification Date", "custom": true},
+        {"source": "email_source_url", "header": "Email Source URL", "custom": true},
+        {"source": "email_source_date", "header": "Email Source Date", "custom": true}
+      ]
+    },
+    "salesforce": {
+      "object": "Lead",
+      "required": ["last_name", "company_name"],
+      "required_note": "Salesforce Lead requires LastName and Company.",
+      "docs_status": "API field names match Salesforce's Lead object reference; not tested against a live org.",
+      "columns": [
+        {"source": "first_name", "header": "FirstName"},
+        {"source": "last_name", "header": "LastName"},
+        {"source": "company_name", "header": "Company"},
+        {"source": "job_title", "header": "Title"},
+        {"source": "email", "header": "Email"},
+        {"source": "phone", "header": "Phone"},
+        {"source": "website", "header": "Website"},
+        {"source": "city", "header": "City"},
+        {"source": "state", "header": "State"},
+        {"source": "country", "header": "Country"},
+        {"source": "email_verification_status", "header": "Email_Verification_Status__c", "custom": true},
+        {"source": "email_verification_tool", "header": "Email_Verification_Tool__c", "custom": true},
+        {"source": "email_verification_date", "header": "Email_Verification_Date__c", "custom": true},
+        {"source": "email_source_url", "header": "Email_Source_URL__c", "custom": true},
+        {"source": "email_source_date", "header": "Email_Source_Date__c", "custom": true}
+      ]
+    },
+    "gohighlevel": {
+      "object": "Contact",
+      "required_any": ["email", "phone"],
+      "required_note": "Assumption: a contact needs at least an email or a phone number.",
+      "docs_status": "Suggested import headers only; not checked against the vendor's current importer.",
+      "columns": [
+        {"source": "first_name", "header": "First Name"},
+        {"source": "last_name", "header": "Last Name"},
+        {"source": "email", "header": "Email"},
+        {"source": "phone", "header": "Phone"},
+        {"source": "company_name", "header": "Company Name"},
+        {"source": "website", "header": "Website"},
+        {"source": "city", "header": "City"},
+        {"source": "state", "header": "State"},
+        {"source": "country", "header": "Country"},
+        {"source": "job_title", "header": "Job Title", "custom": true},
+        {"source": "email_verification_status", "header": "Email Verification Status", "custom": true},
+        {"source": "email_verification_date", "header": "Email Verification Date", "custom": true}
+      ]
+    },
+    "airtable": {
+      "object": "Table (user-defined)",
+      "required": [],
+      "required_note": "Airtable has no fixed schema; these are friendly column names you can rename.",
+      "docs_status": "Generic layout.",
+      "columns": [
+        {"source": "company_name", "header": "Company"},
+        {"source": "website", "header": "Website"},
+        {"source": "first_name", "header": "First Name"},
+        {"source": "last_name", "header": "Last Name"},
+        {"source": "job_title", "header": "Job Title"},
+        {"source": "email", "header": "Email"},
+        {"source": "phone", "header": "Phone"},
+        {"source": "city", "header": "City"},
+        {"source": "state", "header": "State"},
+        {"source": "country", "header": "Country"},
+        {"source": "email_verification_status", "header": "Email Verification Status"},
+        {"source": "email_verification_tool", "header": "Email Verification Tool"},
+        {"source": "email_verification_date", "header": "Email Verification Date"},
+        {"source": "email_source_url", "header": "Email Source URL"},
+        {"source": "email_source_date", "header": "Email Source Date"},
+        {"source": "phone_status", "header": "Phone Status"},
+        {"source": "qa_status", "header": "QA Status"}
+      ]
+    }
+  }
+}

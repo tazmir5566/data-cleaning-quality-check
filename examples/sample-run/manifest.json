@@ -1,0 +1,11 @@
+{
+  "created_utc": "2026-12-07T18:15:40+00:00",
+  "input_file": "01-raw-sample-list.csv",
+  "input_sha256": "9b42fbe709cf25ec441d9b243a0344ee03632f7e4db8cf012d1a9056d6d7e967",
+  "python": "3.13.18",
+  "records_in": 20,
+  "run_id": "sample-2026-12-08",
+  "synthetic": true,
+  "tool": "lead_qa",
+  "tool_version": "0.1.0"
+}

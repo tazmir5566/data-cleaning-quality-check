@@ -1,0 +1,39 @@
+{
+  "email_syntax_counts": {
+    "Invalid syntax (cleared)": 2,
+    "Missing": 1,
+    "Valid syntax": 15
+  },
+  "email_verification_counts": {
+    "Not checked": 15,
+    "Not found": 3
+  },
+  "exact_duplicates_merged": 0,
+  "flag_counts": {
+    "enrichment_conflict": 1,
+    "free_mail_style": 1,
+    "possible_duplicate": 2,
+    "reserved_domain": 15,
+    "role_based": 1
+  },
+  "issue_groups": 0,
+  "issue_records_by_type": {
+    "Conflicting email": 1,
+    "Missing provenance": 1,
+    "Unknown record_id": 1
+  },
+  "limits": [
+    "Checks cover formatting and email syntax/domain format only.",
+    "No DNS/MX lookups, mailbox checks or deliverability tests were performed.",
+    "'Not checked' means no external verification result has been recorded."
+  ],
+  "records_in": 18,
+  "records_out": 18,
+  "run_id": "sample-2026-12-08",
+  "status_counts": {
+    "Needs research": 5,
+    "Needs review": 3,
+    "Ready": 10
+  },
+  "synthetic": true
+}

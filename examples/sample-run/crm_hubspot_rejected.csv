@@ -1,0 +1,9 @@
+record_id,reason
+C03,qa_status is 'Needs review'
+C06,qa_status is 'Needs research'; missing required field 'email' for Contact
+C08,qa_status is 'Needs research'; missing required field 'email' for Contact
+C10,qa_status is 'Needs research'; missing required field 'email' for Contact
+C12,qa_status is 'Needs research'
+C14,qa_status is 'Needs research'
+C16,qa_status is 'Needs review'
+C17,qa_status is 'Needs review'

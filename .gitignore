@@ -1,0 +1,10 @@
+# Real client data must never be committed to this public repository.
+runs/
+*.local.csv
+*.private.csv
+.env
+__pycache__/
+*.pyc
+build/
+dist/
+*.egg-info/

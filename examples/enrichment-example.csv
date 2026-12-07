@@ -1,0 +1,6 @@
+record_id,email,email_source_type,email_source_url,email_source_date,email_verification_status,email_verification_tool,email_verification_date,phone,phone_source_type,phone_source_url,phone_source_date,phone_check_tool,phone_check_date
+C05,lena.ortiz@bluepeak.example,Synthetic demo (no real source),,2026-12-08,,,,,,,,,
+C06,mark.chen@bluepeak.example,,,,,,,,,,,,
+C03,rita.g@acmeanalytics.example,Synthetic demo (no real source),,2026-12-08,,,,,,,,,
+C01,,,,,,,,+1 555 0100,Synthetic demo (no real source),,2026-12-08,,
+C99,someone@nowhere.example,Synthetic demo (no real source),,2026-12-08,,,,,,,,,
